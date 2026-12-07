@@ -1,0 +1,26 @@
+form {
+  padding-top: 20px;
+  font-size: 16px;
+  font-weight: bold;
+}
+form > div {
+  text-align: left;
+  background-color: rgba(85, 85, 85, 0.3333333333);
+  padding: 10px 0;
+}
+form > div .item {
+  width: 50%;
+  margin: 20px auto;
+}
+form > div .item p {
+  border-bottom: 1px solid black;
+}
+form button {
+  margin: 20px 0;
+}
+
+@media screen and (min-width: 1000px) {
+  form {
+    font-size: 24px;
+  }
+}/*# sourceMappingURL=confirm.css.map */

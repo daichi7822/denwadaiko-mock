@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+  <!-- bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-giJF6kkoqNQ00vy+HMDP7azOuL0xtbfIcaT9wjKHr8RbDVddVHyTfAAsrekwKmP1" crossorigin="anonymous">
+  <!-- css -->
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/confirm.css">
+</head>
+<body>
+<div style="background:#222;color:#fff;text-align:center;padding:10px 12px;font-size:13px;line-height:1.7;position:relative;z-index:9999;">※ 本サイトは画面モック（フロントエンドのみ）です。購入・お問い合わせ・予約等の実処理は行われません。</div>
+
+    <div class="var">
+      <h1>LINE・Twitterから<br>簡単お問い合わせ</h1>
+      <div>
+        <a href="https://line.me/ti/p/5Y6G-UxduL"><img src="./img/LINE-icon.png" alt="" class="line-icon"></a>
+        <a href="https://mobile.twitter.com/gorilladaiko"><img src="./img/twitter-icon.png" alt="" class="twitter-icon"></a>
+      </div>
+    </div>
+
+    <div class="blank"></div>
+
+  <section class="wrapper">
+    <form action="#" method="post" onsubmit="return false;">
+      <input type="hidden" name="name" value="">
+      <input type="hidden" name="email" value="">
+      <input type="hidden" name="tel" value="">
+      <input type="hidden" name="content" value="">
+      <h1>お問い合わせ内容</h1>
+      <p>内容に間違いがなければ<br>「送信する」ボタンを押して下さい。</p>
+      <div>
+        <div class="item">
+          <label>お名前</label>
+          <p class="text"></p>
+        </div>
+        <div class="item">
+          <label>メールアドレス</label>
+          <p class="text"></p>
+        </div>
+        <div class="item">
+          <label>電話番号</label>
+          <p class="text"></p>
+        </div>
+        <div class="item">
+          <label>お問い合わせ内容</label>
+          <p class="text"></p>
+        </div>
+      </div>
+      <input type="button" value="内容を修正する" onclick="history.back(-1)">
+      <button type="submit" name="submit">送信する</button>
+    </form>
+  </section>
+
+  <div class="footer">
+      <h1>運営会社 LLC ALPHAHOUSE 合同会社アルファハウス</h1>
+      <h1>〒178-0064<br>東京都練馬区南大泉4−5−3</h1>
+    </div>
+
+  <script src="./js/main.js"></script>
+<script>document.addEventListener("submit",function(e){e.preventDefault();},true);</script></body>
